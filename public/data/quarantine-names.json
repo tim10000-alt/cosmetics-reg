@@ -1,6 +1,6 @@
 {
   "generated": "guardian",
-  "count": 217,
+  "count": 218,
   "items": [
     {
       "id": "aaee98e1-8627-4250-9abb-124cf20ac1e4",
@@ -493,6 +493,10 @@
     {
       "id": "d00fe2ed-a88c-4673-842e-14e1deed6d40",
       "inci": "Zinc oxide 77947 White 1"
+    },
+    {
+      "id": "4d354202-335a-436c-9f3a-eeaa2410fe87",
+      "inci": "Symphytum spp ., with the exception of Symphytum officinale"
     },
     {
       "id": "4da57d27-a085-4a71-a23a-82bf3b07faef",

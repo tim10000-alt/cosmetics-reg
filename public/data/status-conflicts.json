@@ -717,6 +717,23 @@
     },
     {
       "cc": "CA",
+      "cas": "357-57-3",
+      "banned": [
+        {
+          "name": "Brucine 6",
+          "prio": 100
+        }
+      ],
+      "allowed": [
+        {
+          "name": "Brucine",
+          "status": "restricted",
+          "prio": 50
+        }
+      ]
+    },
+    {
+      "cc": "CA",
       "cas": "75-09-2",
       "banned": [
         {
@@ -727,33 +744,6 @@
       "allowed": [
         {
           "name": "Methylene Chloride",
-          "status": "restricted",
-          "prio": 100
-        }
-      ]
-    },
-    {
-      "cc": "CN",
-      "cas": "68989-01-5",
-      "banned": [
-        {
-          "name": "Myristalkonium Saccharinate",
-          "prio": 50
-        }
-      ],
-      "allowed": [
-        {
-          "name": "Benzalkonium Bromide",
-          "status": "listed",
-          "prio": 100
-        },
-        {
-          "name": "Benzalkonium Saccharinate",
-          "status": "listed",
-          "prio": 100
-        },
-        {
-          "name": "Benzalkonium chloride, bromide and saccharinate",
           "status": "restricted",
           "prio": 100
         }
