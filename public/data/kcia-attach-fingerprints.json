@@ -256,5 +256,35 @@
     "parsed_at": "2026-11-25T02:34:01.329Z",
     "entry_count": 2,
     "article_no": "18011"
+  },
+  "public/data/raw-attach/kcia-18042/붙임1. 「에틸부틸아세틸아미노프로피오네이트」 등 4개 표준을 화장품 안전기술규범에 수록하는 것에 관한 공고(2026년 제113호)_국문.pdf": {
+    "sha256": "3c850a3c27e8abd659a329244ac93019f36202ff89e6265befd629682274daa0",
+    "parsed_at": "2026-12-09T03:48:37.260Z",
+    "entry_count": 4,
+    "article_no": "18042"
+  },
+  "public/data/raw-attach/kcia-18042/붙임2. 「화장품 안전기술규범」 4개 표준 제정·개정 항목 총괄표_국문.pdf": {
+    "sha256": "671191e59b0f9b0973801af7e03663d7d4e3dedcf91edf2cb1e9a21258479ade",
+    "parsed_at": "2026-12-09T03:48:37.260Z",
+    "entry_count": 4,
+    "article_no": "18042"
+  },
+  "public/data/raw-attach/kcia-18042/붙임3. 에틸부틸아세틸아미노프로피오네이트 등 4개 표준에 관한 질의응답_국문.pdf": {
+    "sha256": "8d5e3e6e6c5c68ed5211441ff06415d4b3f72934524ff37a4fc7bc5b52725c31",
+    "parsed_at": "2026-12-09T03:48:37.260Z",
+    "entry_count": 4,
+    "article_no": "18042"
+  },
+  "public/data/raw-attach/kcia-18041/붙임. 하이난 섬 외 이동 면세 수입화장품 허가·등록 시범사업 최적화 업무 방안_국문.pdf": {
+    "sha256": "e63eef5577c7b4fbf1c20ae905e7fc290cedac290426561a16cc0a4e701a92e7",
+    "parsed_at": "2026-12-09T03:48:37.260Z",
+    "entry_count": 0,
+    "article_no": "18041"
+  },
+  "public/data/raw-attach/kcia-18040/붙임. 강제성 국가표준 「치약 안전 일반 기술 요구사항」에 관한 해설_국문.pdf": {
+    "sha256": "301ab37b1ae8c30cb8861ad26e43e062440f3a356e82514c41e3557ee2017e2d",
+    "parsed_at": "2026-12-09T03:48:37.260Z",
+    "entry_count": 0,
+    "article_no": "18040"
   }
 }
