@@ -941,6 +941,40 @@
     },
     {
       "cc": "CN",
+      "cas": "1303-96-4",
+      "banned": [
+        {
+          "name": "Sodium Borate",
+          "prio": 50
+        }
+      ],
+      "allowed": [
+        {
+          "name": "Sodium borate",
+          "status": "listed",
+          "prio": 100
+        }
+      ]
+    },
+    {
+      "cc": "CN",
+      "cas": "1330-43-4",
+      "banned": [
+        {
+          "name": "Sodium Borate",
+          "prio": 50
+        }
+      ],
+      "allowed": [
+        {
+          "name": "Sodium borate",
+          "status": "listed",
+          "prio": 100
+        }
+      ]
+    },
+    {
+      "cc": "CN",
       "cas": "75-28-5",
       "banned": [
         {
@@ -1620,23 +1654,6 @@
     },
     {
       "cc": "CN",
-      "cas": "10043-35-3",
-      "banned": [
-        {
-          "name": "Boric acid",
-          "prio": 105
-        }
-      ],
-      "allowed": [
-        {
-          "name": "Boric Acid",
-          "status": "restricted",
-          "prio": 50
-        }
-      ]
-    },
-    {
-      "cc": "CN",
       "cas": "113715-27-8",
       "banned": [
         {
@@ -1712,23 +1729,6 @@
           "name": "Bishydroxyethyl Biscetyl Malonamide",
           "status": "listed",
           "prio": 100
-        }
-      ]
-    },
-    {
-      "cc": "CN",
-      "cas": "11113-50-1",
-      "banned": [
-        {
-          "name": "Boric acid",
-          "prio": 105
-        }
-      ],
-      "allowed": [
-        {
-          "name": "Boric Acid",
-          "status": "restricted",
-          "prio": 50
         }
       ]
     },
