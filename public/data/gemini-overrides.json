@@ -1,6 +1,6 @@
 {
   "note": "Gemini 듀얼합의 자동교정(법령변경 자가치유) — apply-gemini-overrides 가 prio105 로 baking. un-ban 은 권위 annex veto. 사람 개입 0.",
-  "total": 500,
+  "total": 509,
   "corrections": {
     "38629385-37bc-4757-85de-6fba8806a583:KR": {
       "ingredient_id": "38629385-37bc-4757-85de-6fba8806a583",
@@ -5501,6 +5501,105 @@
       "reason": "다이옥세테드린 및 그 염류는 화장품 사용금지 원료에 해당합니다.",
       "by": "gemini-consensus",
       "name": "다이옥세테드린 및 그 염류"
+    },
+    "c628aaf3-4f69-40fe-b18f-d8a3c8999f57:CN": {
+      "ingredient_id": "c628aaf3-4f69-40fe-b18f-d8a3c8999f57",
+      "country_code": "CN",
+      "status": "restricted",
+      "max": 12,
+      "from": "banned",
+      "confidence": 0.9,
+      "reason": "Hydrogen peroxide is restricted with specific maximum limits in China Safety Technical Specifications for Cosmetics.",
+      "by": "gemini-consensus",
+      "name": "과산화수소 및 과산화수소 생성물질"
+    },
+    "ce9c5179-ba47-476f-a15b-bb7ebfd70c8d:CN": {
+      "ingredient_id": "ce9c5179-ba47-476f-a15b-bb7ebfd70c8d",
+      "country_code": "CN",
+      "status": "restricted",
+      "max": 12,
+      "from": "banned",
+      "confidence": 0.9,
+      "reason": "Magnesium peroxide releases hydrogen peroxide and is regulated under the same conditions.",
+      "by": "gemini-consensus",
+      "name": "마그네슘퍼옥사이드"
+    },
+    "8f9b30b0-a7fa-4e7c-9229-9c80ae8d57eb:CN": {
+      "ingredient_id": "8f9b30b0-a7fa-4e7c-9229-9c80ae8d57eb",
+      "country_code": "CN",
+      "status": "restricted",
+      "max": 12,
+      "from": "banned",
+      "confidence": 0.9,
+      "reason": "Calcium peroxide releases hydrogen peroxide and is regulated under the same conditions.",
+      "by": "gemini-consensus",
+      "name": "칼슘퍼옥사이드"
+    },
+    "6fd7ab7b-74de-4006-b3f2-059368da20be:CN": {
+      "ingredient_id": "6fd7ab7b-74de-4006-b3f2-059368da20be",
+      "country_code": "CN",
+      "status": "restricted",
+      "max": 12,
+      "from": "banned",
+      "confidence": 0.9,
+      "reason": "Zinc peroxide releases hydrogen peroxide and is regulated under the same conditions.",
+      "by": "gemini-consensus",
+      "name": "징크퍼옥사이드"
+    },
+    "3c420007-e689-4ea3-af2f-644f43fbe32f:CN": {
+      "ingredient_id": "3c420007-e689-4ea3-af2f-644f43fbe32f",
+      "country_code": "CN",
+      "status": "listed",
+      "max": null,
+      "from": "listed",
+      "confidence": 0.95,
+      "reason": "Castanea sativa bark extract is listed in IECIC.",
+      "by": "gemini-consensus",
+      "name": "유럽밤나무껍질추출물"
+    },
+    "f75dcf32-af59-485a-a4a7-0bc0f80cdc3c:CN": {
+      "ingredient_id": "f75dcf32-af59-485a-a4a7-0bc0f80cdc3c",
+      "country_code": "CN",
+      "status": "listed",
+      "max": null,
+      "from": "listed",
+      "confidence": 0.95,
+      "reason": "Castanea sativa leaf extract is listed in IECIC.",
+      "by": "gemini-consensus",
+      "name": "유럽밤나무잎추출물"
+    },
+    "6e74f165-a689-478f-8dc9-612c2a4d3520:CN": {
+      "ingredient_id": "6e74f165-a689-478f-8dc9-612c2a4d3520",
+      "country_code": "CN",
+      "status": "listed",
+      "max": null,
+      "from": "listed",
+      "confidence": 0.95,
+      "reason": "Castanea sativa seed extract is listed in IECIC.",
+      "by": "gemini-consensus",
+      "name": "유럽밤나무씨추출물"
+    },
+    "fea7de6a-6dcf-49f0-9e3a-eda9414041d7:CN": {
+      "ingredient_id": "fea7de6a-6dcf-49f0-9e3a-eda9414041d7",
+      "country_code": "CN",
+      "status": "banned",
+      "max": null,
+      "from": "listed",
+      "confidence": 0.95,
+      "reason": "Although listed in IECIC, it is marked as a banned ingredient in the Safety Technical Specifications for Cosmetics.",
+      "by": "gemini-consensus",
+      "name": "소듐보레이트"
+    },
+    "b45a85ab-9b9e-4bed-920b-1c8ba44b12a6:CN": {
+      "ingredient_id": "b45a85ab-9b9e-4bed-920b-1c8ba44b12a6",
+      "country_code": "CN",
+      "status": "banned",
+      "max": null,
+      "from": "listed",
+      "confidence": 0.95,
+      "reason": "Although listed in IECIC, the remarks state it is a banned raw material under the Safety and Technical Standards for Cosmetics.",
+      "by": "gemini-consensus",
+      "name": "ISODECYLPARABEN"
     }
   }
 }
