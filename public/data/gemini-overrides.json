@@ -5509,7 +5509,7 @@
       "max": 12,
       "from": "restricted",
       "confidence": 0.95,
-      "reason": "Hydrogen peroxide is restricted to a maximum concentration of 12% in hair products in China.",
+      "reason": "Hydrogen peroxide is restricted to a maximum concentration of 12% in hair products in China according to the Safety and Technical Standards for Cosmetics.",
       "by": "gemini-consensus",
       "name": "과산화수소 및 과산화수소 생성물질"
     },
@@ -5520,7 +5520,7 @@
       "max": 12,
       "from": "restricted",
       "confidence": 0.9,
-      "reason": "Magnesium peroxide releases hydrogen peroxide and follows the same restricted limit in China.",
+      "reason": "Magnesium peroxide releases hydrogen peroxide and is regulated under the same restricted limit in China.",
       "by": "gemini-consensus",
       "name": "마그네슘퍼옥사이드"
     },
@@ -5531,7 +5531,7 @@
       "max": 12,
       "from": "restricted",
       "confidence": 0.9,
-      "reason": "Calcium peroxide releases hydrogen peroxide and follows the same restricted limit in China.",
+      "reason": "Calcium peroxide releases hydrogen peroxide and is regulated under the same restricted limit in China.",
       "by": "gemini-consensus",
       "name": "칼슘퍼옥사이드"
     },
@@ -5542,7 +5542,7 @@
       "max": 12,
       "from": "restricted",
       "confidence": 0.9,
-      "reason": "Zinc peroxide releases hydrogen peroxide and follows the same restricted limit in China.",
+      "reason": "Zinc peroxide releases hydrogen peroxide and is regulated under the same restricted limit in China.",
       "by": "gemini-consensus",
       "name": "징크퍼옥사이드"
     },
@@ -5552,8 +5552,8 @@
       "status": "listed",
       "max": null,
       "from": "listed",
-      "confidence": 0.9,
-      "reason": "Castanea sativa bark extract is included in the IECIC as an allowed ingredient.",
+      "confidence": 0.95,
+      "reason": "Castanea sativa bark extract is listed in the IECIC as an allowed cosmetic ingredient in China.",
       "by": "gemini-consensus",
       "name": "유럽밤나무껍질추출물"
     },
@@ -5563,8 +5563,8 @@
       "status": "listed",
       "max": null,
       "from": "listed",
-      "confidence": 0.9,
-      "reason": "Castanea sativa leaf extract is included in the IECIC as an allowed ingredient.",
+      "confidence": 0.95,
+      "reason": "Castanea sativa leaf extract is listed in the IECIC as an allowed cosmetic ingredient in China.",
       "by": "gemini-consensus",
       "name": "유럽밤나무잎추출물"
     },
@@ -5574,8 +5574,8 @@
       "status": "listed",
       "max": null,
       "from": "listed",
-      "confidence": 0.9,
-      "reason": "Castanea sativa seed extract is included in the IECIC as an allowed ingredient.",
+      "confidence": 0.95,
+      "reason": "Castanea sativa seed extract is listed in the IECIC as an allowed cosmetic ingredient in China.",
       "by": "gemini-consensus",
       "name": "유럽밤나무씨추출물"
     },
