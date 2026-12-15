@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-14T08:11:52.456Z",
+  "generated_at": "2026-12-15T14:03:42.360Z",
   "counts": {
     "countries": 19,
     "ingredients": 36065,
-    "regulations": 95676,
+    "regulations": 95668,
     "quarantine_pending": 4,
     "regulation_sources": 19,
-    "detected_changes_pending": 1915
+    "detected_changes_pending": 1925
   }
 }
