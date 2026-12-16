@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-15T14:03:42.360Z",
-  "totalRegs": 95657,
+  "generated_at": "2026-12-16T08:45:20.672Z",
+  "totalRegs": 95661,
   "coverage": {
     "AR": 4832,
     "BO": 2229,
@@ -27,7 +27,7 @@
     "BO": 2229,
     "BR": 1037,
     "CA": 590,
-    "CN": 10475,
+    "CN": 10479,
     "CO": 2229,
     "EC": 2229,
     "EU": 2131,
@@ -45,7 +45,7 @@
   },
   "restrictedNoLimit": 3815,
   "statusConflicts": 475,
-  "quarantinePending": 4,
+  "quarantinePending": 5,
   "casContaminationSuspects": 223,
   "staleCount": 9,
   "staleSources": [
