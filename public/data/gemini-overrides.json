@@ -1,6 +1,6 @@
 {
   "note": "Gemini 듀얼합의 자동교정(법령변경 자가치유) — apply-gemini-overrides 가 prio105 로 baking. un-ban 은 권위 annex veto. 사람 개입 0.",
-  "total": 508,
+  "total": 500,
   "corrections": {
     "38629385-37bc-4757-85de-6fba8806a583:KR": {
       "ingredient_id": "38629385-37bc-4757-85de-6fba8806a583",
@@ -5501,94 +5501,6 @@
       "reason": "다이옥세테드린 및 그 염류는 화장품 사용금지 원료에 해당합니다.",
       "by": "gemini-consensus",
       "name": "다이옥세테드린 및 그 염류"
-    },
-    "ae3f31a5-e14e-4c0f-9684-7e89b8e96d61:CN": {
-      "ingredient_id": "ae3f31a5-e14e-4c0f-9684-7e89b8e96d61",
-      "country_code": "CN",
-      "status": "banned",
-      "max": null,
-      "from": "banned",
-      "confidence": 0.95,
-      "reason": "Petroleum distillates are prohibited ingredients in the China Safety and Technical Standards for Cosmetics.",
-      "by": "gemini-consensus",
-      "name": "페트롤레움다이스틸레이트"
-    },
-    "c628aaf3-4f69-40fe-b18f-d8a3c8999f57:CN": {
-      "ingredient_id": "c628aaf3-4f69-40fe-b18f-d8a3c8999f57",
-      "country_code": "CN",
-      "status": "restricted",
-      "max": 12,
-      "from": "banned",
-      "confidence": 0.9,
-      "reason": "Hydrogen peroxide and its release substances are restricted in China under specific maximum concentrations (12% for hair, 4% for skin).",
-      "by": "gemini-consensus",
-      "name": "과산화수소 및 과산화수소 생성물질"
-    },
-    "ce9c5179-ba47-476f-a15b-bb7ebfd70c8d:CN": {
-      "ingredient_id": "ce9c5179-ba47-476f-a15b-bb7ebfd70c8d",
-      "country_code": "CN",
-      "status": "restricted",
-      "max": 12,
-      "from": "banned",
-      "confidence": 0.9,
-      "reason": "Magnesium peroxide releases hydrogen peroxide and is regulated under the same conditions as hydrogen peroxide in cosmetics.",
-      "by": "gemini-consensus",
-      "name": "마그네슘퍼옥사이드"
-    },
-    "8f9b30b0-a7fa-4e7c-9229-9c80ae8d57eb:CN": {
-      "ingredient_id": "8f9b30b0-a7fa-4e7c-9229-9c80ae8d57eb",
-      "country_code": "CN",
-      "status": "restricted",
-      "max": 12,
-      "from": "banned",
-      "confidence": 0.9,
-      "reason": "Calcium peroxide releases hydrogen peroxide and is restricted under the same conditions as hydrogen peroxide in cosmetics.",
-      "by": "gemini-consensus",
-      "name": "칼슘퍼옥사이드"
-    },
-    "6fd7ab7b-74de-4006-b3f2-059368da20be:CN": {
-      "ingredient_id": "6fd7ab7b-74de-4006-b3f2-059368da20be",
-      "country_code": "CN",
-      "status": "restricted",
-      "max": 12,
-      "from": "banned",
-      "confidence": 0.9,
-      "reason": "Zinc peroxide releases hydrogen peroxide and is restricted under the same conditions as hydrogen peroxide in cosmetics.",
-      "by": "gemini-consensus",
-      "name": "징크퍼옥사이드"
-    },
-    "00f76ccb-7c74-41dd-b4ca-4ba6afa9c318:CN": {
-      "ingredient_id": "00f76ccb-7c74-41dd-b4ca-4ba6afa9c318",
-      "country_code": "CN",
-      "status": "listed",
-      "max": null,
-      "from": "listed",
-      "confidence": 0.95,
-      "reason": "This ingredient is listed in the IECIC (Inventory of Existing Cosmetic Ingredients in China).",
-      "by": "gemini-consensus",
-      "name": "하이드롤라이즈드오렌지열매추출물"
-    },
-    "15bf8848-e6d2-431a-a2bd-c9b6f268a4c7:CN": {
-      "ingredient_id": "15bf8848-e6d2-431a-a2bd-c9b6f268a4c7",
-      "country_code": "CN",
-      "status": "listed",
-      "max": null,
-      "from": "listed",
-      "confidence": 0.95,
-      "reason": "This ingredient is listed in the IECIC (Inventory of Existing Cosmetic Ingredients in China).",
-      "by": "gemini-consensus",
-      "name": "하이드롤라이즈드태반단백질"
-    },
-    "a150788c-4455-4a3f-811a-dbca2748cc72:CN": {
-      "ingredient_id": "a150788c-4455-4a3f-811a-dbca2748cc72",
-      "country_code": "CN",
-      "status": "listed",
-      "max": null,
-      "from": "listed",
-      "confidence": 0.95,
-      "reason": "This ingredient is listed in the IECIC (Inventory of Existing Cosmetic Ingredients in China).",
-      "by": "gemini-consensus",
-      "name": "하이드롤라이즈드태반추출물"
     }
   }
 }
