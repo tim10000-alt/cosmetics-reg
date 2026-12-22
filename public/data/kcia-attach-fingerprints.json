@@ -286,5 +286,17 @@
     "parsed_at": "2026-12-09T03:48:37.260Z",
     "entry_count": 0,
     "article_no": "18040"
+  },
+  "public/data/raw-attach/kcia-18056/붙임. 수출입 화장품 안전 감독관리 요건의 추가 규범화에 관한 해관총서 공고(2026년 제162호).pdf": {
+    "sha256": "4eeac8a533c3fd4e9acb077f378f5265f5988a6ca87968f2d9761c93dd864f54",
+    "parsed_at": "2026-12-22T00:41:32.307Z",
+    "entry_count": 0,
+    "article_no": "18056"
+  },
+  "public/data/raw-attach/kcia-18055/붙임. 화장품 감독관리 질의응답(2026년 12월).pdf": {
+    "sha256": "4d839fd9eb743f7374bfb9e137a6884121f7ca1c28e0704d2b19ad2a7004781d",
+    "parsed_at": "2026-12-22T00:41:32.307Z",
+    "entry_count": 0,
+    "article_no": "18055"
   }
 }
