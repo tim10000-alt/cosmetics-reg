@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T23:18:06.850Z",
+  "generated_at": "2026-12-23T23:06:26.071Z",
   "totalRegs": 95657,
   "coverage": {
     "AR": 4832,
@@ -45,7 +45,7 @@
   },
   "restrictedNoLimit": 3815,
   "statusConflicts": 475,
-  "quarantinePending": 5,
+  "quarantinePending": 6,
   "casContaminationSuspects": 223,
   "staleCount": 9,
   "staleSources": [
@@ -62,17 +62,13 @@
   "limitAnomalyCount": 0,
   "postHealCorrupt": 0,
   "postHealWhitespace": 0,
-  "sourceFailCount": 10,
+  "sourceFailCount": 6,
   "sourceFailList": [
     "CN:cn_nmpa",
-    "TW:tw_tfda",
     "US:us_fda_cosmetics_announcements",
     "VN:vn_vietnam_dav",
-    "ID:id_indonesia_bpom_cosmetic",
-    "BR:br_anvisa_cosm_ticos",
     "CA:ca_health_canada_cosmetic_ingredient_hotlis",
     "PH:ph_philippines_fda_cosmetic",
-    "KR:kr_mfds",
     "TW:tw_tfda_data"
   ],
   "checked_at_note": "matches regulations-query primary-row logic"
