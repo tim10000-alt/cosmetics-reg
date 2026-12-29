@@ -1,6 +1,6 @@
 {
   "note": "Gemini 듀얼합의 자동교정(법령변경 자가치유) — apply-gemini-overrides 가 prio105 로 baking. un-ban 은 권위 annex veto. 사람 개입 0.",
-  "total": 504,
+  "total": 508,
   "corrections": {
     "38629385-37bc-4757-85de-6fba8806a583:KR": {
       "ingredient_id": "38629385-37bc-4757-85de-6fba8806a583",
@@ -5507,9 +5507,9 @@
       "country_code": "CN",
       "status": "restricted",
       "max": 12,
-      "from": "banned",
-      "confidence": 0.9,
-      "reason": "과산화수소는 중국 화장품안전기술규범(CSAR)상 조건부 사용(restricted) 물질이며 두발용 12%, 피부용 4% 제한이 있음",
+      "from": "restricted",
+      "confidence": 0.95,
+      "reason": "중국 화장품안전기술규범상 과산화수소는 두발용 최대 12% 등 조건부 허용됩니다.",
       "by": "gemini-consensus",
       "name": "과산화수소 및 과산화수소 생성물질"
     },
@@ -5518,9 +5518,9 @@
       "country_code": "CN",
       "status": "restricted",
       "max": 12,
-      "from": "banned",
+      "from": "restricted",
       "confidence": 0.9,
-      "reason": "마그네슘퍼옥사이드는 과산화수소 방출 물질로 중국에서 과산화수소 기준과 동일하게 조건부 허용됨",
+      "reason": "마그네슘퍼옥사이드는 과산화수소 방출물질로 중국 규정상 동일하게 제한됩니다.",
       "by": "gemini-consensus",
       "name": "마그네슘퍼옥사이드"
     },
@@ -5529,9 +5529,9 @@
       "country_code": "CN",
       "status": "restricted",
       "max": 12,
-      "from": "banned",
+      "from": "restricted",
       "confidence": 0.9,
-      "reason": "칼슘퍼옥사이드는 과산화수소 방출 물질로 중국에서 과산화수소 기준과 동일하게 조건부 허용됨",
+      "reason": "칼슘퍼옥사이드는 과산화수소 방출물질로 중국 규정상 동일하게 제한됩니다.",
       "by": "gemini-consensus",
       "name": "칼슘퍼옥사이드"
     },
@@ -5540,11 +5540,55 @@
       "country_code": "CN",
       "status": "restricted",
       "max": 12,
-      "from": "banned",
+      "from": "restricted",
       "confidence": 0.9,
-      "reason": "징크퍼옥사이드는 과산화수소 방출 물질로 중국에서 과산화수소 기준과 동일하게 조건부 허용됨",
+      "reason": "징크퍼옥사이드는 과산화수소 방출물질로 중국 규정상 동일하게 제한됩니다.",
       "by": "gemini-consensus",
       "name": "징크퍼옥사이드"
+    },
+    "1650943b-ebd5-4e8d-8488-9fba88dc9c29:CN": {
+      "ingredient_id": "1650943b-ebd5-4e8d-8488-9fba88dc9c29",
+      "country_code": "CN",
+      "status": "listed",
+      "max": null,
+      "from": "listed",
+      "confidence": 0.95,
+      "reason": "중국 IECIC에 정식 등재되어 있는 원료입니다.",
+      "by": "gemini-consensus",
+      "name": "IRIS FLORENTINA EXTRACT"
+    },
+    "7633c209-82d6-4f5f-a442-46443e9aa826:CN": {
+      "ingredient_id": "7633c209-82d6-4f5f-a442-46443e9aa826",
+      "country_code": "CN",
+      "status": "listed",
+      "max": null,
+      "from": "listed",
+      "confidence": 0.95,
+      "reason": "중국 IECIC에 정식 등재되어 있는 원료입니다.",
+      "by": "gemini-consensus",
+      "name": "표고버섯균사체추출물"
+    },
+    "e9380092-a08f-4bcf-82b8-8c6735c73cae:CN": {
+      "ingredient_id": "e9380092-a08f-4bcf-82b8-8c6735c73cae",
+      "country_code": "CN",
+      "status": "listed",
+      "max": null,
+      "from": "listed",
+      "confidence": 0.95,
+      "reason": "중국 IECIC에 정식 등재되어 있는 원료입니다.",
+      "by": "gemini-consensus",
+      "name": "표고버섯추출물"
+    },
+    "62c577aa-17e9-4068-9d5c-b4b2564fa944:CN": {
+      "ingredient_id": "62c577aa-17e9-4068-9d5c-b4b2564fa944",
+      "country_code": "CN",
+      "status": "listed",
+      "max": null,
+      "from": "listed",
+      "confidence": 0.95,
+      "reason": "중국 IECIC에 정식 등재되어 있는 원료입니다.",
+      "by": "gemini-consensus",
+      "name": "VANILLA PLANIFOLIA EXTRACT"
     }
   }
 }
