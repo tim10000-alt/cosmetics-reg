@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-31T23:55:15.706Z",
-  "totalRegs": 95445,
+  "generated_at": "2027-01-01T23:46:48.975Z",
+  "totalRegs": 95442,
   "coverage": {
     "AR": 4832,
     "BO": 2189,
@@ -27,7 +27,7 @@
     "BO": 2189,
     "BR": 1037,
     "CA": 590,
-    "CN": 10479,
+    "CN": 10475,
     "CO": 2189,
     "EC": 2189,
     "EU": 2090,
@@ -44,7 +44,7 @@
     "VN": 1815
   },
   "restrictedNoLimit": 3815,
-  "statusConflicts": 461,
+  "statusConflicts": 462,
   "quarantinePending": 6,
   "casContaminationSuspects": 223,
   "staleCount": 9,
@@ -62,10 +62,9 @@
   "limitAnomalyCount": 0,
   "postHealCorrupt": 0,
   "postHealWhitespace": 0,
-  "sourceFailCount": 7,
+  "sourceFailCount": 6,
   "sourceFailList": [
     "CN:cn_nmpa",
-    "TW:tw_tfda",
     "US:us_fda_cosmetics_announcements",
     "VN:vn_vietnam_dav",
     "CA:ca_health_canada_cosmetic_ingredient_hotlis",
